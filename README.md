@@ -21,4 +21,42 @@ windows-bruteforce-detection-splunk/
     └── findings.md
     # windows-bruteforce-detection-splunk
     ```
+# Brute Force Investigation
+
+## Summary
+
+Multiple failed login events were observed on the Windows host.
+
+## Events Observed
+
+4625 - Failed Login
+4624 - Successful Login
+4740 - Account Lockout
+
+## Investigation
+
+I reviewed the failed login events and checked the
+source, account and timestamps.
+
+## Detection Logic
+
+Multiple failed login attempts from the same source
+within a short time window were treated as suspicious.
+
+## Findings
+
+Source:
+Account:
+Time:
+Failed Attempts:
+
+## Verdict
+
+Suspicious / Benign / Needs Further Investigation
+
+## Recommendation
+
+Review the source system, verify the user activity,
+and monitor for additional authentication events.
+```
 
