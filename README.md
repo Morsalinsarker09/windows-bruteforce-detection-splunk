@@ -1,3 +1,4 @@
+<img width="1472" height="759" alt="Untitled" src="https://github.com/user-attachments/assets/ac7a709a-0ed8-401f-9521-a45afd1ed1ff" />
 ```
 windows-bruteforce-detection-splunk/
 │
